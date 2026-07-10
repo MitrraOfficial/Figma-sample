@@ -1,2 +1,2 @@
-# Figma-sample
-A clean and responsive clone of a modern website built using HTML5 and CSS3 with an organized folder structure and reusable components.
+# Clone-websites-
+A practice project replicating the design and user interface of the original website to strengthen HTML, CSS, and JavaScript skills. This project is for educational purposes only.
